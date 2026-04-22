@@ -1,11 +1,6 @@
-# 🚀 Lab 32 — Cloud-Based Jupyter Environment & Machine Learning
+# 🚀 Lab  — Cloud-Based Jupyter Environment & Machine Learning
 
-**Course:** Data Science — Week 7  
-**Topic:** Cloud Computing for Data Science  
-**Platform:** Google Colab  
-**Estimated Time:** 30–45 minutes  
 
----
 
 ## 📌 Description
 
